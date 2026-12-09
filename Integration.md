@@ -398,4 +398,3 @@ section. CORS must also be enabled by the media origin for Chromecast.
 API references: [Apple sample-buffer PiP](https://developer.apple.com/documentation/avkit/avpictureinpicturecontroller/contentsource-swift.class/init(samplebufferdisplaylayer:playbackdelegate:)),
 [Google Cast text tracks](https://developers.google.com/cast/docs/ios_sender/media_tracks),
 [Samsung HLS subtitle specifications](https://developer.samsung.com/smarttv/develop/specifications/general-specifications.html).
-
